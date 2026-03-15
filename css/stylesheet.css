@@ -1,0 +1,205 @@
+html {
+  font-size: 13px;
+  font-family: "Barlow Semi Condensed", sans-serif;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: hsl(214, 17%, 92%);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+.card-container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+article {
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+article > header {
+  display: flex;
+  gap: 1rem;
+  justify-content: flex-start;
+}
+article > header > .img-container {
+  border-radius: 50%;
+}
+.img-container > img {
+  max-width: 100%;
+  border-radius: 50%;
+}
+hgroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+hgroup > h3 {
+  font-size: 1.25rem;
+  color: hsl(0, 0%, 100%);
+  font-weight: 600;
+  text-transform: capitalize;
+}
+hgroup > h4 {
+  font-size: 1rem;
+  color: hsl(214, 17%, 92%);
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+section {
+  font-size: 1.75rem;
+  font-weight: 600;
+  line-height: 2.25rem;
+}
+section::first-letter {
+  text-transform: uppercase;
+}
+p {
+  font-size: 1.1rem;
+  line-height: 1.25rem;
+  font-weight: 500;
+  word-spacing: -0.07rem;
+  color: hsl(214, 17%, 92%);
+}
+/*styling first card*/
+.card-container > article:first-child {
+  background-color: hsl(263, 55%, 52%);
+}
+.card-container > article:first-child > section {
+  color: hsl(0, 0%, 100%);
+}
+.card-container > article:first-child > p {
+  color: hsl(260, 100%, 95%);
+}
+
+/*styling second card*/
+.card-container > article:nth-child(2) {
+  background-color: hsl(217, 19%, 35%);
+}
+.card-container > article:nth-child(2) > header h3 {
+  color: hsl(214, 17%, 92%);
+}
+
+.card-container > article:nth-child(2) > header h4 {
+  color: hsl(224, 10%, 45%);
+}
+.card-container > article:nth-child(2) > section {
+  color: hsl(214, 17%, 92%);
+}
+.card-container > article:nth-child(2) > p {
+  color: hsl(0, 0%, 81%);
+}
+
+/*styling third card*/
+
+.card-container > article:nth-child(3) {
+  background-color: hsl(0, 0%, 100%);
+}
+.card-container > article:nth-child(3) > header h3 {
+  color: hsl(224, 10%, 45%);
+}
+.card-container > article:nth-child(3) > header h4 {
+  color: hsl(0, 0%, 81%);
+}
+.card-container > article:nth-child(3) > section {
+  color: hsl(217, 19%, 35%);
+}
+.card-container > article:nth-child(3) > p {
+  color: hsl(224, 10%, 45%);
+}
+
+/*styling fourth card*/
+
+.card-container > article:nth-child(4) {
+  background-color: hsl(219, 29%, 14%);
+}
+
+.card-container > article:nth-child(4) > header h3 {
+  color: hsl(214, 17%, 92%);
+}
+.card-container > article:nth-child(4) > header h4 {
+  color: hsl(214, 17%, 92%);
+}
+
+.card-container > article:nth-child(4) > section {
+  color: hsl(0, 0%, 100%);
+}
+.card-container > article:nth-child(4) > p {
+  color: hsl(214, 17%, 92%);
+}
+
+/*styling 5th card*/
+
+.card-container > article:nth-child(5) {
+  background-color: hsl(0, 0%, 100%);
+}
+.card-container > article:nth-child(5) > header h3 {
+  color: hsl(224, 10%, 45%);
+}
+.card-container > article:nth-child(5) > header h4 {
+  color: hsl(0, 0%, 81%);
+}
+
+.card-container > article:nth-child(5) > section {
+  color: hsl(217, 19%, 35%);
+}
+.card-container > article:nth-child(5) > p {
+  color: hsl(0, 0%, 81%);
+}
+
+/*media queries*/
+@media (min-width: 768px) {
+  body {
+    padding: 0;
+  }
+  .card-container {
+    width: 90%;
+    max-width: 978px;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+  }
+
+  .card-container > article:first-child {
+    background-image: url("../images/bg-pattern-quotation.svg");
+    background-position: top right;
+    background-repeat: no-repeat;
+    grid-column-start: 1;
+    grid-column-end: 3;
+  }
+  .card-container > article:nth-child(2) {
+    grid-column-start: 3;
+    grid-column-end: 4;
+  }
+  .card-container > article:nth-child(3) {
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 2;
+    grid-row-end: 3;
+  }
+  .card-container > article:nth-child(4) {
+    grid-column-start: 2;
+    grid-column-end: 4;
+  }
+  .card-container > article:nth-child(5) {
+    grid-column-start: 4;
+    grid-column-end: 5;
+    grid-row-start: 1;
+    grid-row-end: 3;
+  }
+}
